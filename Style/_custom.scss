@@ -1,5 +1,9 @@
-$primary : #6D071A;
-$dark : #2B2B2B;
-$light : #F4F4F4;
+$primary: #6D071A;
+$dark: #2B2B2B;
+$light: #F4F4F4;
+
+$headings-font-family: 'Neuton', serif;
+$font-family-sans-serif: 'Inter', sans-serif;
+$font-size-base: 1.125rem;
 
 @import '../node_modules/bootstrap/scss/bootstrap.scss';
